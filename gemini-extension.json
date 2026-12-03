@@ -1,0 +1,11 @@
+{
+  "name": "sunzu",
+  "version": "1.0.1",
+  "description": "User research with synthetic humans: depth interviews, concept, usability and ad tests, with a sourced report in minutes.",
+  "mcpServers": {
+    "sunzu": {
+      "httpUrl": "https://app.sunzu.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

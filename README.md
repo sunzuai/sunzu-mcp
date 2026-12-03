@@ -40,6 +40,16 @@ claude mcp login sunzu
 
 **VS Code** (GitHub Copilot): [add Sunzu to VS Code](https://vscode.dev/redirect/mcp/install?name=sunzu&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.sunzu.com%2Fmcp%22%7D)
 
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/sunzuai/sunzu-mcp
+```
+
+Then run `/mcp auth sunzu` inside Gemini CLI to sign in.
+
+**Gemini app**: in Settings, open Connected apps, add a custom MCP server named Sunzu with the URL `https://app.sunzu.com/mcp`, then sign in.
+
 **Any other client**, as JSON:
 
 ```json
