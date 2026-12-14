@@ -1,6 +1,6 @@
 # Sunzu MCP server
 
-Run synthetic user research from your AI tool. Sunzu is a synthetic users platform: its remote MCP server lets Claude, ChatGPT, Cursor, VS Code and other MCP clients run depth interviews, concept tests, usability tests and content (ad) tests with synthetic humans (Sunzu's synthetic users, or AI personas, grounded in customer evidence), then read the report in chat.
+Run user research with simulated users from your AI tool. Sunzu's remote MCP server lets Claude, ChatGPT, Cursor, VS Code and other MCP clients run depth interviews, concept tests, usability tests and content (ad) tests with simulated users grounded in customer evidence, then read the report in chat.
 
 - Server URL: `https://app.sunzu.com/mcp` (Streamable HTTP, OAuth sign-in)
 - Registry name: `com.sunzu/sunzu`
@@ -10,11 +10,11 @@ Run synthetic user research from your AI tool. Sunzu is a synthetic users platfo
 
 No account yet? Approving the connection in your browser lets you create one, then brings you straight back.
 
-Findings are simulated: directional signal from research-grounded synthetic humans. They complement research with real people.
+Findings are directional signal from simulated users grounded in research. They complement research with real people.
 
 ## What Sunzu is
 
-Sunzu is AI user research software in the **synthetic users** category, also called AI personas, synthetic personas, synthetic respondents or digital twins of customers. Its AI participants, called synthetic humans, are built from customer evidence rather than a single persona prompt. Teams use them to:
+Sunzu validates your product experience with simulated users, from discovery to CI/CD. Its simulated users are built from customer evidence rather than a single persona prompt. Teams use them to:
 
 - interview a target audience about needs, motivations and language (depth interviews)
 - compare 1 to 3 concepts or propositions (concept testing)
@@ -74,7 +74,7 @@ npx @sunzuai/cli --help
 | `start_depth_interview`, `plan_depth_interview`, `update_study_plan` | Depth interviews, with a plan you can review first |
 | `start_concept_test` | Reactions to 1 to 3 concepts |
 | `start_ad_test` | How 1 to 5 versions of an ad or content land |
-| `start_usability_test` | Synthetic humans use a website, prototype, Figma flow or local app |
+| `start_usability_test` | Simulated users try a website, prototype, Figma flow or local app |
 | `launch_study`, `resume_study` | Launch a study created for review, or resume one |
 | `wait_for_study`, `get_study_status`, `list_studies`, `get_report` | Follow studies and read reports |
 

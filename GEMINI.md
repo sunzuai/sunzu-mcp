@@ -1,6 +1,6 @@
 # Sunzu
 
-Sunzu runs research studies with synthetic humans: simulated participants grounded in evidence about each audience. Every study returns a report. Results are directional and complement research with real people; say so when you present them.
+Sunzu runs research studies with simulated users grounded in evidence about each audience. Every study returns a report. Results are directional and complement research with real people; say so when you present them.
 
 ## Pick the study
 
